@@ -1,0 +1,159 @@
+# Smart Innovation in Full-Stack Development
+
+# Building Scalable, Secure & Performant Java Applications with Modern Architecture
+
+# Hire Me
+
+# Download Resume
+
+
+# Full-stack Java developer with real-world experience in API development, microservices, scalable
+#                     backends & interactive UIs.
+
+# Innovating Digital Solutions with Java
+
+# I'm a passionate full-stack developer specializing in Java-based applications. With over 5 years
+#                         of experience, I've built scalable enterprise solutions, RESTful APIs, and modern web
+#                         applications that drive business growth
+
+
+# My expertise spans the entire development lifecycle, from concept to deployment, ensuring robust,
+#                         secure, and high-performance applications that exceed client expectations.
+
+
+# Expertise across the full stack with a focus on Java ecosystem and modern development practices
+
+# Showcasing my latest work in full-stack development with Java and modern frameworks
+
+# E-Commerce Microservices Platform
+
+# A scalable e-commerce solution built with Spring Boot microservices, React frontend, and
+#                             Docker containerization. Features include payment integration, inventory management, and
+#                             real-time notifications.
+
+# Financial Analytics Dashboard
+
+# Enterprise dashboard for financial data visualization and analysis. Built with Java backend,
+#                             REST APIs, and interactive React charts. Handles large datasets with optimized queries and
+#                             caching.
+
+# Healthcare Management System
+
+# A comprehensive healthcare platform for patient management, appointment scheduling, and
+#                             medical records. Features secure authentication, HIPAA compliance, and real-time updates.
+
+
+# Work Experience
+
+# Professional journey in software development and engineering roles
+
+# Senior Full-Stack Developer
+
+
+# TechSolutions Inc.
+
+
+# Lead development of enterprise applications using Java, Spring Boot, and React. Architect
+#                             microservices solutions and mentor junior developers. Improved application performance by
+#                             40% through optimization.
+
+
+# Java Backend Developer
+
+# Digital Innovations LLC
+
+
+# Developed RESTful APIs and backend services for fintech applications. Implemented security
+#                             features and database optimizations. Collaborated with frontend teams to deliver full-stack
+#                             solutions.
+
+# Software Engineer
+
+# StartUp Ventures
+
+# Full-stack development of web applications using Java and JavaScript frameworks. Participated
+#                             in agile development cycles and contributed to product design decisions.
+
+
+# Ready to start your next project? Let's discuss how we can work together
+
+
+# &copy; 2024 JavaDevPro Portfolio. All rights reserved. | Designed with premium business aesthetics
+
+
+
+
+
+# // Form submission
+# document.getElementById('contactForm').addEventListener('submit', function (e) {
+#     e.preventDefault();
+#     alert('Thank you for your message! I will get back to you soon.');
+#     this.reset();
+# });
+
+# // Animate skill bars on scroll
+# const observerOptions = {
+#     threshold: 0.5
+# };
+
+# const observer = new IntersectionObserver((entries) => {
+#     entries.forEach(entry => {
+#         if (entry.isIntersecting) {
+#             const skillBars = entry.target.querySelectorAll('.skill-progress');
+#             skillBars.forEach(bar => {
+#                 // Reset width to 0 then animate to actual width
+#                 const width = bar.style.width;
+#                 bar.style.width = '0%';
+#                 setTimeout(() => {
+#                     bar.style.width = width;
+#                 }, 300);
+#             });
+#         }
+#     });
+# }, observerOptions);
+
+# // Observe skills section
+# const skillsSection = document.querySelector('.skills');
+# if (skillsSection) {
+#     observer.observe(skillsSection);
+# }
+
+# // Smooth scrolling for anchor links
+# document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+#     anchor.addEventListener('click', function (e) {
+#         e.preventDefault();
+
+#         const targetId = this.getAttribute('href');
+#         if (targetId === '#') return;
+
+#         const targetElement = document.querySelector(targetId);
+#         if (targetElement) {
+#             window.scrollTo({
+#                 top: targetElement.offsetTop - 80,
+#                 behavior: 'smooth'
+#             });
+#         }
+#     });
+# });
+
+# // Add active class to nav links on scroll
+# window.addEventListener('scroll', () => {
+#     const sections = document.querySelectorAll('section');
+#     const navLinks = document.querySelectorAll('.navbar .nav-links a');
+
+#     let current = '';
+#     sections.forEach(section => {
+#         const sectionTop = section.offsetTop;
+#         const sectionHeight = section.clientHeight;
+#         if (scrollY >= (sectionTop - 100)) {
+#             current = section.getAttribute('id');
+#         }
+#     });
+
+#     navLinks.forEach(link => {
+#         link.classList.remove('active');
+#         if (link.getAttribute('href') === `#${current}`) {
+#             link.classList.add('active');
+#         }
+#     });
+# });
